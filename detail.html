@@ -1,0 +1,229 @@
+<!-- detail.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu | 상품 상세</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Sellu 홈으로">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sellu</span>
+        <span class="brand-sub">셀유</span>
+      </a>
+
+      <form class="search" role="search" aria-label="상품 검색">
+        <input class="search-input" type="search" placeholder="브랜드명/상품명으로 검색" />
+        <button class="btn btn-quiet" type="submit">검색</button>
+      </form>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link" href="./">홈</a>
+        <a class="nav-link is-active" href="./list.html">상품</a>
+        <a class="nav-link" href="./cart.html">장바구니</a>
+        <a class="nav-link" href="./admin.html">관리</a>
+      </nav>
+
+      <a class="cart-chip" href="./cart.html" aria-label="장바구니로 이동">
+        <span class="cart-chip-icon" aria-hidden="true">🛒</span>
+        <span>장바구니</span>
+        <span class="cart-chip-count" aria-label="담긴 상품 수">2</span>
+      </a>
+    </div>
+
+    <div class="container header-row2">
+      <div class="breadcrumb">
+        <a href="./">홈</a>
+        <span aria-hidden="true">/</span>
+        <a href="./list.html">상품</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb-current">상세</span>
+      </div>
+
+      <div class="micro-note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>마감/발송은 정확한 날짜로 안내합니다 (카운트다운/자극 요소 없음)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container product-layout">
+        <!-- Gallery -->
+        <div class="gallery">
+          <div class="gallery-main" aria-label="상품 이미지(더미)">
+            <div class="gallery-ph">Image</div>
+          </div>
+          <div class="gallery-thumbs" aria-label="썸네일">
+            <button class="thumb is-active" type="button" aria-label="이미지 1 선택"><span>1</span></button>
+            <button class="thumb" type="button" aria-label="이미지 2 선택"><span>2</span></button>
+            <button class="thumb" type="button" aria-label="이미지 3 선택"><span>3</span></button>
+          </div>
+          <div class="info-strip">
+            <span class="badge badge-gold">진행 중</span>
+            <span class="badge badge-outline">Pick</span>
+            <span class="strip-item">마감: <strong>2026.01.11 (일) 23:00</strong></span>
+            <span class="strip-item">발송예정: <strong>2026.01.14 (수) 순차</strong></span>
+          </div>
+        </div>
+
+        <!-- Buy panel -->
+        <aside class="buy-panel" aria-label="구매 패널">
+          <div class="buy-top">
+            <div class="buy-title">삼원가든 뼈없는 소갈비찜</div>
+            <div class="buy-sub muted">냉동 · 1팩 기준 · 더미 시안</div>
+          </div>
+
+          <div class="buy-price">
+            <div class="price-lg">19,900원</div>
+            <div class="muted small">배송비 3,000원 (5만원 이상 무료)</div>
+          </div>
+
+          <div class="key-facts">
+            <div class="fact">
+              <div class="fact-label">공동구매 마감</div>
+              <div class="fact-value">2026.01.11 (일) 23:00</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">발송예정</div>
+              <div class="fact-value">2026.01.14 (수)부터 순차</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">재고 표기(선택)</div>
+              <div class="fact-value">잔여 42 (더미)</div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="opt">옵션</label>
+            <select id="opt" class="input">
+              <option>기본 (1팩)</option>
+              <option>2팩 세트</option>
+              <option>가정용 파우치형</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label class="label" for="qty">수량</label>
+              <span class="muted small">마감 전 수량 조정 가능</span>
+            </div>
+            <div class="qty" data-qty>
+              <button class="qty-btn" type="button" data-qty-minus aria-label="수량 감소">−</button>
+              <input id="qty" class="qty-input" type="number" min="1" max="20" value="1" aria-label="수량" />
+              <button class="qty-btn" type="button" data-qty-plus aria-label="수량 증가">+</button>
+            </div>
+          </div>
+
+          <div class="buy-actions">
+            <a class="btn btn-ghost w-100" href="./cart.html">장바구니 담기</a>
+            <a class="btn btn-primary w-100" href="./checkout.html">바로 구매</a>
+          </div>
+
+          <div class="policy-brief">
+            <div class="policy-brief-title">짧은 정책 요약</div>
+            <p class="muted small">
+              마감 전: 옵션/수량 변경 가능 · 마감 후: 상품별 기준에 따름 ·
+              품절/부분취소 시 자동 반영(가능하도록 설계).
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="상세 정보 탭">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="desc">설명</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="group">공동구매 조건</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="ship">배송·환불</button>
+          </div>
+
+          <div class="tab-panels">
+            <section class="tab-panel is-active" data-panel="desc" role="tabpanel">
+              <div class="prose">
+                <h3>제품 설명</h3>
+                <p>
+                  가정에서 간편하게 즐기는 프리미엄 간편식 컨셉의 더미 콘텐츠입니다.
+                  실제 운영에서는 원산지/보관/알레르기/구성 등을 이 영역에 정리합니다.
+                </p>
+                <ul>
+                  <li>구성: 1팩(더미)</li>
+                  <li>보관: 냉동 보관 권장</li>
+                  <li>섭취: 해동 후 데우기</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="tab-panel" data-panel="group" role="tabpanel">
+              <div class="prose">
+                <h3>공동구매 조건</h3>
+                <div class="info-table">
+                  <div class="info-row">
+                    <div class="info-k">마감일</div>
+                    <div class="info-v"><strong>2026.01.11 (일) 23:00</strong></div>
+                  </div>
+                  <div class="info-row">
+                    <div class="info-k">발송예정</div>
+                    <div class="info-v"><strong>2026.01.14 (수)부터 순차</strong></div>
+                  </div>
+                  <div class="info-row">
+                    <div class="info-k">수량/옵션 변경</div>
+                    <div class="info-v">마감 전 가능 · 마감 후 제한될 수 있음</div>
+                  </div>
+                  <div class="info-row">
+                    <div class="info-k">품절/부분출고</div>
+                    <div class="info-v">상품별 기준에 따라 부분취소/부분출고 가능</div>
+                  </div>
+                </div>
+                <p class="muted small">
+                  “카운트다운/긴급 문구” 대신, 운영 규칙을 객관 정보로만 제공합니다.
+                </p>
+              </div>
+            </section>
+
+            <section class="tab-panel" data-panel="ship" role="tabpanel">
+              <div class="prose">
+                <h3>배송·환불 안내</h3>
+                <ul>
+                  <li>배송: 발송예정일 기준 순차 출고(더미)</li>
+                  <li>환불: 마감 전 취소 가능 · 마감 후 상품별 기준 적용</li>
+                  <li>교환/반품: 신선/냉동 특성상 일부 제한될 수 있음</li>
+                </ul>
+                <div class="callout">
+                  <div class="callout-title">핵심 요약</div>
+                  <p class="callout-text">정책은 “짧고 명확하게”, 고객은 “안심하고 판단”할 수 있게.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sellu (셀유)</div>
+        <div class="footer-muted">프리미엄 큐레이션 공동구매 · 공개형/검색·링크 유입 중심</div>
+      </div>
+      <div class="footer-links">
+        <a href="./list.html">상품</a>
+        <a href="./cart.html">장바구니</a>
+        <a href="./admin.html">관리</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

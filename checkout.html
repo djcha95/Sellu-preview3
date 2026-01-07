@@ -1,0 +1,215 @@
+<!-- checkout.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu | 주문/결제</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Sellu 홈으로">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sellu</span>
+        <span class="brand-sub">셀유</span>
+      </a>
+
+      <form class="search" role="search" aria-label="상품 검색">
+        <input class="search-input" type="search" placeholder="브랜드명/상품명으로 검색" />
+        <button class="btn btn-quiet" type="submit">검색</button>
+      </form>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link" href="./">홈</a>
+        <a class="nav-link" href="./list.html">상품</a>
+        <a class="nav-link is-active" href="./checkout.html">결제</a>
+        <a class="nav-link" href="./admin.html">관리</a>
+      </nav>
+
+      <a class="cart-chip" href="./cart.html" aria-label="장바구니로 이동">
+        <span class="cart-chip-icon" aria-hidden="true">🛒</span>
+        <span>장바구니</span>
+        <span class="cart-chip-count" aria-label="담긴 상품 수">2</span>
+      </a>
+    </div>
+
+    <div class="container header-row2">
+      <div class="breadcrumb">
+        <a href="./">홈</a>
+        <span aria-hidden="true">/</span>
+        <a href="./cart.html">장바구니</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb-current">주문/결제</span>
+      </div>
+
+      <div class="micro-note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>정책 확인은 체크박스 과장 대신, 텍스트 기반으로 정리합니다</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container checkout-layout">
+        <div class="checkout-main">
+          <div class="section-head tight">
+            <h1 class="section-title">주문/결제</h1>
+            <p class="section-desc">필수 항목만, 빠르게. 정보는 “정확히”.</p>
+          </div>
+
+          <div class="stack">
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">배송지</h2>
+                <p class="muted small">더미 입력 폼 (백엔드 미연동)</p>
+              </div>
+              <div class="card-body form-grid">
+                <div class="field">
+                  <label class="label" for="name">받는 분</label>
+                  <input id="name" class="input" placeholder="이름" />
+                </div>
+                <div class="field">
+                  <label class="label" for="phone">연락처</label>
+                  <input id="phone" class="input" placeholder="010-0000-0000" />
+                </div>
+                <div class="field col-2">
+                  <label class="label" for="addr">주소</label>
+                  <input id="addr" class="input" placeholder="도로명 주소" />
+                </div>
+                <div class="field col-2">
+                  <label class="label" for="memo">요청사항</label>
+                  <input id="memo" class="input" placeholder="예) 문 앞에 두고 문자 부탁드려요" />
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">결제수단</h2>
+              </div>
+              <div class="card-body">
+                <div class="pay-grid" role="radiogroup" aria-label="결제수단 선택">
+                  <label class="pay-option">
+                    <input type="radio" name="pay" checked />
+                    <span class="pay-title">카드 결제</span>
+                    <span class="pay-desc muted small">일반 카드</span>
+                  </label>
+                  <label class="pay-option">
+                    <input type="radio" name="pay" />
+                    <span class="pay-title">간편결제</span>
+                    <span class="pay-desc muted small">카카오/네이버 등</span>
+                  </label>
+                  <label class="pay-option">
+                    <input type="radio" name="pay" />
+                    <span class="pay-title">계좌이체</span>
+                    <span class="pay-desc muted small">가상계좌/이체</span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-head">
+                <h2 class="card-title">정책 확인</h2>
+              </div>
+              <div class="card-body">
+                <div class="policy-lines">
+                  <div class="policy-line">
+                    <span class="badge badge-outline">필수</span>
+                    <p class="policy-text">
+                      공동구매 상품은 <strong>마감일 이후</strong> 변경/취소가 제한될 수 있으며,
+                      상품별 기준에 따라 <strong>부분취소/부분환불</strong>이 적용될 수 있습니다.
+                    </p>
+                    <label class="policy-check">
+                      <input type="checkbox" />
+                      <span>확인</span>
+                    </label>
+                  </div>
+
+                  <div class="policy-line">
+                    <span class="badge badge-outline">필수</span>
+                    <p class="policy-text">
+                      발송예정일은 집계/수급 상황에 따라 변동될 수 있으며,
+                      변동 시 공지/안내를 제공합니다.
+                    </p>
+                    <label class="policy-check">
+                      <input type="checkbox" />
+                      <span>확인</span>
+                    </label>
+                  </div>
+
+                  <div class="policy-line">
+                    <span class="badge badge-outline">선택</span>
+                    <p class="policy-text">
+                      마케팅 정보 수신(선택)
+                    </p>
+                    <label class="policy-check">
+                      <input type="checkbox" />
+                      <span>동의</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <aside class="summary" aria-label="결제 요약">
+          <div class="summary-card">
+            <div class="summary-title">결제 요약</div>
+
+            <div class="summary-row">
+              <span class="muted">상품금액</span>
+              <span>49,700원</span>
+            </div>
+            <div class="summary-row">
+              <span class="muted">배송비</span>
+              <span>3,000원</span>
+            </div>
+            <div class="summary-divider" aria-hidden="true"></div>
+            <div class="summary-row total">
+              <span>총 결제금액</span>
+              <span class="price">52,700원</span>
+            </div>
+
+            <div class="summary-sub">
+              <div class="muted small">예상 발송</div>
+              <div class="small"><strong>2026.01.10 ~ 2026.01.14</strong> (상품별 상이)</div>
+              <div class="muted small mt-6">마감/발송 요약</div>
+              <div class="small">마감 이후 변경 제한 가능 · 일정 변동 시 안내</div>
+            </div>
+
+            <button class="btn btn-primary w-100" type="button">결제하기 (더미)</button>
+            <a class="btn btn-ghost w-100" href="./cart.html">장바구니로</a>
+
+            <p class="muted small mt-10">
+              * 실제 결제는 연동 전이며, UI/정보 구조 검토용 시안입니다.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sellu (셀유)</div>
+        <div class="footer-muted">프리미엄 큐레이션 공동구매 · 공개형/검색·링크 유입 중심</div>
+      </div>
+      <div class="footer-links">
+        <a href="./">홈</a>
+        <a href="./list.html">상품</a>
+        <a href="./admin.html">관리</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

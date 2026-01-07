@@ -1,0 +1,326 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu | 홈</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Sellu 홈으로">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sellu</span>
+        <span class="brand-sub">셀유</span>
+      </a>
+
+      <form class="search" role="search" aria-label="상품 검색">
+        <input class="search-input" type="search" placeholder="브랜드명/상품명으로 검색" />
+        <button class="btn btn-quiet" type="submit">검색</button>
+      </form>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link is-active" href="./">홈</a>
+        <a class="nav-link" href="./list.html">상품</a>
+        <a class="nav-link" href="./cart.html">장바구니</a>
+        <a class="nav-link" href="./admin.html">관리</a>
+      </nav>
+
+      <a class="cart-chip" href="./cart.html" aria-label="장바구니로 이동">
+        <span class="cart-chip-icon" aria-hidden="true">🛒</span>
+        <span>장바구니</span>
+        <span class="cart-chip-count" aria-label="담긴 상품 수">2</span>
+      </a>
+    </div>
+
+    <div class="container header-row2">
+      <div class="category-bar" aria-label="카테고리">
+        <a class="cat-link is-active" href="./list.html">전체</a>
+        <a class="cat-link" href="./list.html#cat=food">식품</a>
+        <a class="cat-link" href="./list.html#cat=life">생활</a>
+        <a class="cat-link" href="./list.html#cat=beauty">뷰티</a>
+        <a class="cat-link" href="./list.html#cat=kids">키즈</a>
+      </div>
+
+      <div class="micro-note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>공개형 쇼핑 · 링크/검색 유입 중심 · 공동구매는 "정보로" 안내합니다</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Curated Group-buy</p>
+          <h1 class="hero-title">조용하지만 단단한 기준으로, 필요한 것만 정리해드립니다.</h1>
+          <p class="hero-desc">
+            Sellu는 "백화점 온라인몰의 정돈감"과 "공동구매의 합리성" 사이에서,
+            마감·발송·정책 같은 핵심 정보를 먼저 보여드립니다.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="./list.html">진행 상품 보기</a>
+            <a class="btn btn-ghost" href="#trust">정책/신뢰 안내</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="운영 지표 요약(더미)">
+            <div class="metric">
+              <div class="metric-label">평균 발송 준비</div>
+              <div class="metric-value">D+2 ~ D+5</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">부분취소</div>
+              <div class="metric-value">가능(조건 안내)</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">문의 응대</div>
+              <div class="metric-value">평일 10–18시</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="이번 주 Pick 미리보기">
+          <div class="hero-card-top">
+            <div>
+              <div class="card-kicker">이번 주 Pick</div>
+              <div class="card-title">삼원가든 뼈없는 소갈비찜</div>
+            </div>
+            <span class="badge badge-gold">진행 중</span>
+          </div>
+
+          <div class="kv">
+            <div class="kv-row">
+              <span class="kv-label">가격</span>
+              <span class="kv-value"><strong class="price">19,900원</strong></span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-label">마감일</span>
+              <span class="kv-value">2026.01.11 (일) 23:00</span>
+            </div>
+            <div class="kv-row">
+              <span class="kv-label">발송예정</span>
+              <span class="kv-value">2026.01.14 (수) 순차</span>
+            </div>
+          </div>
+
+          <div class="hero-card-actions">
+            <a class="btn btn-primary w-100" href="./detail.html">상세 보기</a>
+            <a class="btn btn-quiet w-100" href="./list.html#section=closing">마감 임박 모아보기</a>
+          </div>
+
+          <p class="muted small">
+            * 더미 데이터 기반 시안입니다. 실제 운영 시 정책/일정은 관리자에서 설정됩니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-head">
+        <h2 class="section-title">정제된 추천 섹션</h2>
+        <p class="section-desc">과장 없이, "지금 필요한 정보"를 먼저 배치합니다.</p>
+      </div>
+
+      <div class="container grid-3">
+        <article class="panel">
+          <div class="panel-head">
+            <h3 class="panel-title">이번 주 Pick</h3>
+            <a class="panel-link" href="./list.html#section=pick">전체 보기</a>
+          </div>
+
+          <div class="mini-list">
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">삼원가든 뼈없는 소갈비찜</div>
+                <div class="mini-meta">마감 2026.01.11 · 발송 2026.01.14</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">19,900원</div>
+                <span class="badge badge-outline">Pick</span>
+              </div>
+            </a>
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">ABC 콤부차 3종</div>
+                <div class="mini-meta">마감 2026.01.12 · 발송 2026.01.15</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">12,500원</div>
+                <span class="badge badge-outline">상시</span>
+              </div>
+            </a>
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">루테인 &amp; 지아잔틴</div>
+                <div class="mini-meta">마감 2026.01.10 · 발송 2026.01.13</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">18,900원</div>
+                <span class="badge badge-outline">한정</span>
+              </div>
+            </a>
+          </div>
+        </article>
+
+        <article class="panel" id="closing">
+          <div class="panel-head">
+            <h3 class="panel-title">마감 임박</h3>
+            <a class="panel-link" href="./list.html#section=closing">전체 보기</a>
+          </div>
+
+          <div class="mini-list">
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">완도산 산모 미역</div>
+                <div class="mini-meta">마감 2026.01.08 · 발송 2026.01.12</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">9,900원</div>
+                <span class="badge badge-warm">마감 임박</span>
+              </div>
+            </a>
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">파김치 1kg</div>
+                <div class="mini-meta">마감 2026.01.08 · 발송 2026.01.10</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">14,900원</div>
+                <span class="badge badge-warm">마감 임박</span>
+              </div>
+            </a>
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">국내산 순살족발</div>
+                <div class="mini-meta">마감 2026.01.09 · 발송 2026.01.12</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">17,900원</div>
+                <span class="badge badge-warm">D-1</span>
+              </div>
+            </a>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h3 class="panel-title">진행 중</h3>
+            <a class="panel-link" href="./list.html#status=ongoing">전체 보기</a>
+          </div>
+
+          <div class="mini-list">
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">스타곱 소곱창</div>
+                <div class="mini-meta">마감 2026.01.13 · 발송 2026.01.16</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">24,900원</div>
+                <span class="badge badge-gold">진행</span>
+              </div>
+            </a>
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">자르 무선청소기</div>
+                <div class="mini-meta">마감 2026.01.15 · 발송 2026.01.20</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">59,000원</div>
+                <span class="badge badge-gold">진행</span>
+              </div>
+            </a>
+            <a class="mini-item" href="./detail.html">
+              <div class="mini-main">
+                <div class="mini-title">전설의 왕만두 2종</div>
+                <div class="mini-meta">마감 2026.01.12 · 발송 2026.01.17</div>
+              </div>
+              <div class="mini-side">
+                <div class="mini-price">11,900원</div>
+                <span class="badge badge-outline">예약</span>
+              </div>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="trust">
+      <div class="container section-head">
+        <h2 class="section-title">신뢰 섹션</h2>
+        <p class="section-desc">첫 진입에서 정책이 보이면, 설득이 "구조"로 됩니다.</p>
+      </div>
+
+      <div class="container trust-grid">
+        <article class="trust-card">
+          <div class="trust-icon" aria-hidden="true">🔒</div>
+          <h3 class="trust-title">결제</h3>
+          <p class="trust-desc">
+            결제 단계에서 총액/배송비/예상 발송일을 함께 표기합니다. (시안 더미)
+          </p>
+          <ul class="trust-list">
+            <li>카드/간편결제 UI 제공</li>
+            <li>정책 확인은 텍스트 중심</li>
+            <li>과장/자극형 문구 지양</li>
+          </ul>
+        </article>
+
+        <article class="trust-card">
+          <div class="trust-icon" aria-hidden="true">🚚</div>
+          <h3 class="trust-title">배송</h3>
+          <p class="trust-desc">
+            공동구매는 "마감 후 집계 → 발송 준비" 특성이 있어, 발송예정일을 기준으로 안내합니다.
+          </p>
+          <ul class="trust-list">
+            <li>마감일/발송예정일 명시</li>
+            <li>부분출고 가능 여부 안내</li>
+            <li>배송 지연 시 공지 노출</li>
+          </ul>
+        </article>
+
+        <article class="trust-card">
+          <div class="trust-icon" aria-hidden="true">🧾</div>
+          <h3 class="trust-title">환불/취소</h3>
+          <p class="trust-desc">
+            "가능/불가"만 말하지 않고, 기준을 짧고 명확하게 안내합니다.
+          </p>
+          <ul class="trust-list">
+            <li>마감 전: 옵션/수량 변경 가능</li>
+            <li>마감 후: 상품별 기준에 따름</li>
+            <li>품절/부분취소는 자동 반영 가능</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="container notice-bar" role="note">
+        <span class="notice-badge">안내</span>
+        <p class="notice-text">
+          이 페이지는 "클릭 가능한 정적 시안"입니다. 실제 결제/재고/주문처리는 백엔드 연동 시 적용됩니다.
+        </p>
+        <a class="notice-link" href="./admin.html">관리 화면 보기</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sellu (셀유)</div>
+        <div class="footer-muted">프리미엄 큐레이션 공동구매 · 공개형/검색·링크 유입 중심</div>
+      </div>
+      <div class="footer-links">
+        <a href="./list.html">상품</a>
+        <a href="./checkout.html">결제</a>
+        <a href="./admin.html">관리</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+

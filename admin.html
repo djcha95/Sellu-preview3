@@ -1,0 +1,309 @@
+<!-- admin.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu | 관리자</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Sellu 홈으로">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sellu</span>
+        <span class="brand-sub">셀유</span>
+      </a>
+
+      <form class="search" role="search" aria-label="상품 검색(관리)">
+        <input class="search-input" type="search" placeholder="주문번호/상품명 검색" />
+        <button class="btn btn-quiet" type="submit">검색</button>
+      </form>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link" href="./">홈</a>
+        <a class="nav-link" href="./list.html">상품</a>
+        <a class="nav-link" href="./cart.html">장바구니</a>
+        <a class="nav-link is-active" href="./admin.html">관리</a>
+      </nav>
+
+      <a class="cart-chip" href="./cart.html" aria-label="장바구니로 이동">
+        <span class="cart-chip-icon" aria-hidden="true">🛒</span>
+        <span>장바구니</span>
+        <span class="cart-chip-count" aria-label="담긴 상품 수">2</span>
+      </a>
+    </div>
+
+    <div class="container header-row2">
+      <div class="breadcrumb">
+        <a href="./">홈</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb-current">관리</span>
+      </div>
+
+      <div class="micro-note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>간단 톤: 가격/마감/발송일/재고와 주문 상태를 한 화면에서</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container admin-layout">
+        <div class="admin-top">
+          <div class="section-head tight">
+            <h1 class="section-title">관리자</h1>
+            <p class="section-desc">더미 데이터 기반 · 최소 인터랙션(토글/복사/모달)</p>
+          </div>
+
+          <div class="admin-actions">
+            <button class="btn btn-ghost" type="button">상품 추가 (더미)</button>
+            <button class="btn btn-primary" type="button">변경 저장 (더미)</button>
+          </div>
+        </div>
+
+        <div class="admin-grid">
+          <!-- 상품 관리 -->
+          <section class="card">
+            <div class="card-head">
+              <h2 class="card-title">상품 관리</h2>
+              <p class="muted small">핵심만: 가격/마감/발송/재고</p>
+            </div>
+
+            <div class="card-body">
+              <div class="admin-products">
+                <div class="admin-product">
+                  <div class="admin-product-title">삼원가든 뼈없는 소갈비찜</div>
+                  <div class="admin-fields">
+                    <label class="mini-field">
+                      <span>가격</span>
+                      <input class="input input-sm" value="19900" />
+                    </label>
+                    <label class="mini-field">
+                      <span>마감</span>
+                      <input class="input input-sm" value="2026-01-11 23:00" />
+                    </label>
+                    <label class="mini-field">
+                      <span>발송</span>
+                      <input class="input input-sm" value="2026-01-14" />
+                    </label>
+                    <label class="mini-field">
+                      <span>재고</span>
+                      <input class="input input-sm" value="42" />
+                    </label>
+                  </div>
+                </div>
+
+                <div class="admin-product">
+                  <div class="admin-product-title">파김치 1kg</div>
+                  <div class="admin-fields">
+                    <label class="mini-field">
+                      <span>가격</span>
+                      <input class="input input-sm" value="14900" />
+                    </label>
+                    <label class="mini-field">
+                      <span>마감</span>
+                      <input class="input input-sm" value="2026-01-08 20:00" />
+                    </label>
+                    <label class="mini-field">
+                      <span>발송</span>
+                      <input class="input input-sm" value="2026-01-10" />
+                    </label>
+                    <label class="mini-field">
+                      <span>재고</span>
+                      <input class="input input-sm" value="18" />
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 주문 관리 -->
+          <section class="card">
+            <div class="card-head">
+              <h2 class="card-title">주문</h2>
+              <p class="muted small">결제상태/주문상태/송장/발송일</p>
+            </div>
+
+            <div class="card-body">
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th>주문번호</th>
+                      <th>고객</th>
+                      <th>결제</th>
+                      <th>주문상태</th>
+                      <th>택배사</th>
+                      <th>송장번호</th>
+                      <th>발송일</th>
+                      <th class="t-right">액션</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr data-order-row>
+                      <td>#A-10241</td>
+                      <td>김*현</td>
+                      <td><span class="badge badge-outline">PAID</span></td>
+                      <td>
+                        <button class="status-toggle" type="button" data-status-toggle data-status="PREP">
+                          <span class="status-dot" aria-hidden="true"></span>
+                          <span class="status-text">준비중</span>
+                        </button>
+                      </td>
+                      <td>CJ</td>
+                      <td>
+                        <span class="mono" data-invoice>1234-5678-9012</span>
+                        <button class="btn btn-quiet btn-xs" type="button" data-copy="#A-10241" data-copy-text="1234-5678-9012">복사</button>
+                      </td>
+                      <td>2026.01.14</td>
+                      <td class="t-right">
+                        <button class="btn btn-ghost btn-sm" type="button"
+                          data-open-invoice
+                          data-order="#A-10241"
+                          data-carrier="CJ"
+                          data-invoice="1234-5678-9012"
+                          data-shipdate="2026-01-14"
+                        >송장 입력</button>
+                      </td>
+                    </tr>
+
+                    <tr data-order-row>
+                      <td>#A-10242</td>
+                      <td>이*진</td>
+                      <td><span class="badge badge-outline">PAID</span></td>
+                      <td>
+                        <button class="status-toggle" type="button" data-status-toggle data-status="SHIP">
+                          <span class="status-dot" aria-hidden="true"></span>
+                          <span class="status-text">발송완료</span>
+                        </button>
+                      </td>
+                      <td>롯데</td>
+                      <td>
+                        <span class="mono" data-invoice>9876-5432-1000</span>
+                        <button class="btn btn-quiet btn-xs" type="button" data-copy="#A-10242" data-copy-text="9876-5432-1000">복사</button>
+                      </td>
+                      <td>2026.01.10</td>
+                      <td class="t-right">
+                        <button class="btn btn-ghost btn-sm" type="button"
+                          data-open-invoice
+                          data-order="#A-10242"
+                          data-carrier="롯데"
+                          data-invoice="9876-5432-1000"
+                          data-shipdate="2026-01-10"
+                        >송장 입력</button>
+                      </td>
+                    </tr>
+
+                    <tr data-order-row>
+                      <td>#A-10243</td>
+                      <td>박*수</td>
+                      <td><span class="badge badge-outline">PENDING</span></td>
+                      <td>
+                        <button class="status-toggle" type="button" data-status-toggle data-status="WAIT">
+                          <span class="status-dot" aria-hidden="true"></span>
+                          <span class="status-text">결제대기</span>
+                        </button>
+                      </td>
+                      <td>-</td>
+                      <td>
+                        <span class="mono muted" data-invoice>-</span>
+                        <button class="btn btn-quiet btn-xs" type="button" disabled>복사</button>
+                      </td>
+                      <td>-</td>
+                      <td class="t-right">
+                        <button class="btn btn-ghost btn-sm" type="button"
+                          data-open-invoice
+                          data-order="#A-10243"
+                          data-carrier=""
+                          data-invoice=""
+                          data-shipdate=""
+                        >송장 입력</button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="admin-hint">
+                <span class="notice-badge">팁</span>
+                <p class="notice-text">
+                  “복사/토글/송장 입력” 같은 자주 쓰는 액션만 강조하고,
+                  나머지는 과장 없이 정돈된 테이블로 유지합니다.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Invoice modal -->
+    <div class="modal" id="invoiceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="송장 입력">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel" role="document">
+        <div class="modal-head">
+          <div>
+            <div class="modal-title">송장 입력</div>
+            <div class="muted small">주문 <span class="mono" id="modalOrder">-</span></div>
+          </div>
+          <button class="btn btn-quiet" type="button" data-close-modal aria-label="닫기">닫기</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="field">
+              <label class="label" for="mCarrier">택배사</label>
+              <select id="mCarrier" class="input">
+                <option value="">선택</option>
+                <option value="CJ">CJ</option>
+                <option value="롯데">롯데</option>
+                <option value="한진">한진</option>
+                <option value="우체국">우체국</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="label" for="mInvoice">송장번호</label>
+              <input id="mInvoice" class="input mono" placeholder="예) 1234-5678-9012" />
+            </div>
+            <div class="field col-2">
+              <label class="label" for="mShipDate">발송일</label>
+              <input id="mShipDate" class="input" placeholder="YYYY-MM-DD" />
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button class="btn btn-ghost" type="button" data-close-modal>취소</button>
+            <button class="btn btn-primary" type="button" data-save-invoice>저장 (더미)</button>
+          </div>
+
+          <p class="muted small mt-10">
+            * 저장은 화면 반영만 수행합니다(정적 시안). 실제 저장/검증은 백엔드에서 처리.
+          </p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sellu (셀유)</div>
+        <div class="footer-muted">프리미엄 큐레이션 공동구매 · 공개형/검색·링크 유입 중심</div>
+      </div>
+      <div class="footer-links">
+        <a href="./">홈</a>
+        <a href="./list.html">상품</a>
+        <a href="./cart.html">장바구니</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!-- cart.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu | 장바구니</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Sellu 홈으로">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sellu</span>
+        <span class="brand-sub">셀유</span>
+      </a>
+
+      <form class="search" role="search" aria-label="상품 검색">
+        <input class="search-input" type="search" placeholder="브랜드명/상품명으로 검색" />
+        <button class="btn btn-quiet" type="submit">검색</button>
+      </form>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link" href="./">홈</a>
+        <a class="nav-link" href="./list.html">상품</a>
+        <a class="nav-link is-active" href="./cart.html">장바구니</a>
+        <a class="nav-link" href="./admin.html">관리</a>
+      </nav>
+
+      <a class="cart-chip" href="./cart.html" aria-label="장바구니로 이동">
+        <span class="cart-chip-icon" aria-hidden="true">🛒</span>
+        <span>장바구니</span>
+        <span class="cart-chip-count" aria-label="담긴 상품 수">2</span>
+      </a>
+    </div>
+
+    <div class="container header-row2">
+      <div class="breadcrumb">
+        <a href="./">홈</a>
+        <span aria-hidden="true">/</span>
+        <span class="breadcrumb-current">장바구니</span>
+      </div>
+      <div class="micro-note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>마감/발송/환불 요약을 결제 전 단계에서 다시 확인합니다</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container cart-layout">
+        <div class="cart-main">
+          <div class="section-head tight">
+            <h1 class="section-title">장바구니</h1>
+            <p class="section-desc">옵션/수량 변경은 마감 전 기준으로 반영됩니다. (더미)</p>
+          </div>
+
+          <div class="cart-list">
+            <article class="cart-item" data-qty>
+              <div class="cart-thumb" aria-hidden="true">Image</div>
+
+              <div class="cart-info">
+                <a class="cart-title" href="./detail.html">삼원가든 뼈없는 소갈비찜</a>
+                <div class="cart-meta">
+                  <span class="badge badge-outline">기본(1팩)</span>
+                  <span class="meta-dot" aria-hidden="true">•</span>
+                  <span class="muted small">마감 2026.01.11 · 발송 2026.01.14</span>
+                </div>
+
+                <div class="cart-controls">
+                  <div class="qty">
+                    <button class="qty-btn" type="button" data-qty-minus aria-label="수량 감소">−</button>
+                    <input class="qty-input" type="number" min="1" max="20" value="1" aria-label="수량" />
+                    <button class="qty-btn" type="button" data-qty-plus aria-label="수량 증가">+</button>
+                  </div>
+
+                  <button class="btn btn-quiet btn-sm" type="button">삭제</button>
+                </div>
+              </div>
+
+              <div class="cart-price">
+                <div class="price">19,900원</div>
+                <div class="muted small">소계</div>
+              </div>
+            </article>
+
+            <article class="cart-item" data-qty>
+              <div class="cart-thumb" aria-hidden="true">Image</div>
+
+              <div class="cart-info">
+                <a class="cart-title" href="./detail.html">파김치 1kg</a>
+                <div class="cart-meta">
+                  <span class="badge badge-outline">기본</span>
+                  <span class="meta-dot" aria-hidden="true">•</span>
+                  <span class="muted small">마감 2026.01.08 · 발송 2026.01.10</span>
+                </div>
+
+                <div class="cart-controls">
+                  <div class="qty">
+                    <button class="qty-btn" type="button" data-qty-minus aria-label="수량 감소">−</button>
+                    <input class="qty-input" type="number" min="1" max="20" value="2" aria-label="수량" />
+                    <button class="qty-btn" type="button" data-qty-plus aria-label="수량 증가">+</button>
+                  </div>
+
+                  <button class="btn btn-quiet btn-sm" type="button">삭제</button>
+                </div>
+              </div>
+
+              <div class="cart-price">
+                <div class="price">29,800원</div>
+                <div class="muted small">소계</div>
+              </div>
+            </article>
+          </div>
+
+          <div class="cart-note">
+            <div class="notice-badge">요약</div>
+            <p class="notice-text">
+              마감 전: 옵션/수량 변경 가능 · 마감 후: 상품별 기준 적용 ·
+              품절/부분출고 발생 시 부분취소/부분환불 규칙에 따라 처리됩니다.
+            </p>
+          </div>
+        </div>
+
+        <aside class="summary" aria-label="결제 요약">
+          <div class="summary-card">
+            <div class="summary-title">결제 요약</div>
+            <div class="summary-row">
+              <span class="muted">상품금액</span>
+              <span>49,700원</span>
+            </div>
+            <div class="summary-row">
+              <span class="muted">배송비</span>
+              <span>3,000원</span>
+            </div>
+            <div class="summary-divider" aria-hidden="true"></div>
+            <div class="summary-row total">
+              <span>총 결제금액</span>
+              <span class="price">52,700원</span>
+            </div>
+
+            <div class="summary-sub">
+              <div class="muted small">예상 발송</div>
+              <div class="small"><strong>2026.01.10 ~ 2026.01.14</strong> (상품별 상이)</div>
+            </div>
+
+            <a class="btn btn-primary w-100" href="./checkout.html">주문/결제하기</a>
+            <a class="btn btn-ghost w-100" href="./list.html">계속 쇼핑</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sellu (셀유)</div>
+        <div class="footer-muted">프리미엄 큐레이션 공동구매 · 공개형/검색·링크 유입 중심</div>
+      </div>
+      <div class="footer-links">
+        <a href="./">홈</a>
+        <a href="./list.html">상품</a>
+        <a href="./admin.html">관리</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

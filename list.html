@@ -1,0 +1,319 @@
+<!-- list.html -->
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sellu | 상품 목록</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Sellu 홈으로">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sellu</span>
+        <span class="brand-sub">셀유</span>
+      </a>
+
+      <form class="search" role="search" aria-label="상품 검색">
+        <input class="search-input" type="search" placeholder="브랜드명/상품명으로 검색" />
+        <button class="btn btn-quiet" type="submit">검색</button>
+      </form>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a class="nav-link" href="./">홈</a>
+        <a class="nav-link is-active" href="./list.html">상품</a>
+        <a class="nav-link" href="./cart.html">장바구니</a>
+        <a class="nav-link" href="./admin.html">관리</a>
+      </nav>
+
+      <a class="cart-chip" href="./cart.html" aria-label="장바구니로 이동">
+        <span class="cart-chip-icon" aria-hidden="true">🛒</span>
+        <span>장바구니</span>
+        <span class="cart-chip-count" aria-label="담긴 상품 수">2</span>
+      </a>
+    </div>
+
+    <div class="container header-row2">
+      <div class="category-bar" aria-label="카테고리">
+        <a class="cat-link is-active" href="./list.html">전체</a>
+        <a class="cat-link" href="./list.html#cat=food">식품</a>
+        <a class="cat-link" href="./list.html#cat=life">생활</a>
+        <a class="cat-link" href="./list.html#cat=beauty">뷰티</a>
+        <a class="cat-link" href="./list.html#cat=kids">키즈</a>
+      </div>
+
+      <div class="micro-note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>필터는 최소로, 마감·발송·정책 정보는 카드에서 바로 확인</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container section-head">
+        <h1 class="section-title">진행 상품</h1>
+        <p class="section-desc">“공동구매 기간성”은 객관 정보(마감일/발송예정일)로만 표현합니다.</p>
+      </div>
+
+      <div class="container toolbar">
+        <div class="filters" aria-label="필터">
+          <div class="chipset" role="group" aria-label="진행 상태">
+            <button class="chip is-active" type="button">전체</button>
+            <button class="chip" type="button">진행 중</button>
+            <button class="chip" type="button">마감 임박</button>
+            <button class="chip" type="button">종료</button>
+          </div>
+
+          <div class="selects">
+            <label class="select">
+              <span class="select-label">카테고리</span>
+              <select>
+                <option>전체</option>
+                <option>식품</option>
+                <option>생활</option>
+                <option>뷰티</option>
+                <option>키즈</option>
+              </select>
+            </label>
+
+            <label class="select">
+              <span class="select-label">정렬</span>
+              <select>
+                <option>추천순</option>
+                <option>마감일 빠른순</option>
+                <option>가격 낮은순</option>
+                <option>가격 높은순</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="count muted">총 <strong>12</strong>개 (더미)</div>
+      </div>
+
+      <div class="container product-grid">
+        <!-- 카드 1 -->
+        <article class="product-card">
+          <a class="product-thumb" href="./detail.html" aria-label="상품 상세로 이동">
+            <div class="thumb-ph" aria-hidden="true">Image</div>
+            <div class="thumb-badges">
+              <span class="badge badge-outline">Pick</span>
+              <span class="badge badge-gold">진행 중</span>
+            </div>
+          </a>
+          <div class="product-body">
+            <a class="product-title" href="./detail.html">삼원가든 뼈없는 소갈비찜</a>
+            <div class="product-price-row">
+              <div class="price">19,900원</div>
+              <div class="muted small">1팩</div>
+            </div>
+
+            <div class="meta-grid">
+              <div class="meta-item">
+                <div class="meta-label">마감일</div>
+                <div class="meta-value">2026.01.11 (일) 23:00</div>
+              </div>
+              <div class="meta-item">
+                <div class="meta-label">발송예정</div>
+                <div class="meta-value">2026.01.14 (수) 순차</div>
+              </div>
+            </div>
+
+            <div class="card-foot">
+              <a class="btn btn-primary btn-sm" href="./detail.html">상세</a>
+              <a class="btn btn-ghost btn-sm" href="./cart.html">담기</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 카드 2 -->
+        <article class="product-card">
+          <a class="product-thumb" href="./detail.html">
+            <div class="thumb-ph" aria-hidden="true">Image</div>
+            <div class="thumb-badges">
+              <span class="badge badge-warm">마감 임박</span>
+              <span class="badge badge-outline">식품</span>
+            </div>
+          </a>
+          <div class="product-body">
+            <a class="product-title" href="./detail.html">파김치 1kg</a>
+            <div class="product-price-row">
+              <div class="price">14,900원</div>
+              <div class="muted small">냉장</div>
+            </div>
+            <div class="meta-grid">
+              <div class="meta-item">
+                <div class="meta-label">마감일</div>
+                <div class="meta-value">2026.01.08 (목) 20:00</div>
+              </div>
+              <div class="meta-item">
+                <div class="meta-label">발송예정</div>
+                <div class="meta-value">2026.01.10 (토) 순차</div>
+              </div>
+            </div>
+            <div class="card-foot">
+              <a class="btn btn-primary btn-sm" href="./detail.html">상세</a>
+              <a class="btn btn-ghost btn-sm" href="./cart.html">담기</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 카드 3 -->
+        <article class="product-card">
+          <a class="product-thumb" href="./detail.html">
+            <div class="thumb-ph" aria-hidden="true">Image</div>
+            <div class="thumb-badges">
+              <span class="badge badge-gold">진행 중</span>
+              <span class="badge badge-outline">생활</span>
+            </div>
+          </a>
+          <div class="product-body">
+            <a class="product-title" href="./detail.html">자르 무선청소기</a>
+            <div class="product-price-row">
+              <div class="price">59,000원</div>
+              <div class="muted small">무료배송</div>
+            </div>
+            <div class="meta-grid">
+              <div class="meta-item">
+                <div class="meta-label">마감일</div>
+                <div class="meta-value">2026.01.15 (목) 23:00</div>
+              </div>
+              <div class="meta-item">
+                <div class="meta-label">발송예정</div>
+                <div class="meta-value">2026.01.20 (화) 순차</div>
+              </div>
+            </div>
+            <div class="card-foot">
+              <a class="btn btn-primary btn-sm" href="./detail.html">상세</a>
+              <a class="btn btn-ghost btn-sm" href="./cart.html">담기</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 카드 4 -->
+        <article class="product-card">
+          <a class="product-thumb" href="./detail.html">
+            <div class="thumb-ph" aria-hidden="true">Image</div>
+            <div class="thumb-badges">
+              <span class="badge badge-outline">예약</span>
+              <span class="badge badge-outline">식품</span>
+            </div>
+          </a>
+          <div class="product-body">
+            <a class="product-title" href="./detail.html">전설의 왕만두 2종 (고기/김치)</a>
+            <div class="product-price-row">
+              <div class="price">11,900원</div>
+              <div class="muted small">냉동</div>
+            </div>
+            <div class="meta-grid">
+              <div class="meta-item">
+                <div class="meta-label">마감일</div>
+                <div class="meta-value">2026.01.12 (월) 21:00</div>
+              </div>
+              <div class="meta-item">
+                <div class="meta-label">발송예정</div>
+                <div class="meta-value">2026.01.17 (토) 순차</div>
+              </div>
+            </div>
+            <div class="card-foot">
+              <a class="btn btn-primary btn-sm" href="./detail.html">상세</a>
+              <a class="btn btn-ghost btn-sm" href="./cart.html">담기</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 카드 5 -->
+        <article class="product-card">
+          <a class="product-thumb" href="./detail.html">
+            <div class="thumb-ph" aria-hidden="true">Image</div>
+            <div class="thumb-badges">
+              <span class="badge badge-warm">D-1</span>
+              <span class="badge badge-outline">식품</span>
+            </div>
+          </a>
+          <div class="product-body">
+            <a class="product-title" href="./detail.html">국내산 순살족발</a>
+            <div class="product-price-row">
+              <div class="price">17,900원</div>
+              <div class="muted small">냉장</div>
+            </div>
+            <div class="meta-grid">
+              <div class="meta-item">
+                <div class="meta-label">마감일</div>
+                <div class="meta-value">2026.01.09 (금) 22:00</div>
+              </div>
+              <div class="meta-item">
+                <div class="meta-label">발송예정</div>
+                <div class="meta-value">2026.01.12 (월) 순차</div>
+              </div>
+            </div>
+            <div class="card-foot">
+              <a class="btn btn-primary btn-sm" href="./detail.html">상세</a>
+              <a class="btn btn-ghost btn-sm" href="./cart.html">담기</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 카드 6 -->
+        <article class="product-card">
+          <a class="product-thumb" href="./detail.html">
+            <div class="thumb-ph" aria-hidden="true">Image</div>
+            <div class="thumb-badges">
+              <span class="badge badge-gold">진행 중</span>
+              <span class="badge badge-outline">건강</span>
+            </div>
+          </a>
+          <div class="product-body">
+            <a class="product-title" href="./detail.html">루테인 &amp; 지아잔틴</a>
+            <div class="product-price-row">
+              <div class="price">18,900원</div>
+              <div class="muted small">30일</div>
+            </div>
+            <div class="meta-grid">
+              <div class="meta-item">
+                <div class="meta-label">마감일</div>
+                <div class="meta-value">2026.01.10 (토) 23:00</div>
+              </div>
+              <div class="meta-item">
+                <div class="meta-label">발송예정</div>
+                <div class="meta-value">2026.01.13 (화) 순차</div>
+              </div>
+            </div>
+            <div class="card-foot">
+              <a class="btn btn-primary btn-sm" href="./detail.html">상세</a>
+              <a class="btn btn-ghost btn-sm" href="./cart.html">담기</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="container pager">
+        <button class="btn btn-ghost" type="button" disabled>이전</button>
+        <div class="pager-info">1 / 2</div>
+        <button class="btn btn-ghost" type="button">다음</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Sellu (셀유)</div>
+        <div class="footer-muted">프리미엄 큐레이션 공동구매 · 공개형/검색·링크 유입 중심</div>
+      </div>
+      <div class="footer-links">
+        <a href="./">홈</a>
+        <a href="./checkout.html">결제</a>
+        <a href="./admin.html">관리</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
